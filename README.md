@@ -1,0 +1,2 @@
+# -lk-projem
+Fal dünyası 
