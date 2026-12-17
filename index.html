@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FalDunyasi</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: system-ui, sans-serif;
+      background: #0f0b1d;
+      color: #f5f3ff;
+    }
+    .box {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #1a1430;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    h1 { margin-top: 0; font-size: 1.5rem; }
+    p { color: #c4bce0; line-height: 1.5; }
+    button {
+      background: #9333ea;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .out {
+      margin-top: 14px;
+      padding: 12px;
+      background: #110d22;
+      border-radius: 10px;
+      color: #e9d5ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>FalDunyasi</h1>
+    <p>Sayt hazırdır. Aşağıdakı düyməyə basaraq yoxlaya bilərsən.</p>
+    <button onclick="showMsg()">Baxışı aç</button>
+    <div id="result" class="out">Hələ baxış açılmayıb.</div>
+  </div>
+
+  <script>
+    function showMsg() {
+      const msgs = [
+        "Yaxın günlərdə xoş xəbər və yeni fürsət görünür.",
+        "Səbirli ol, verdiyin qərarın nəticəsi müsbət olacaq.",
+        "Enerjini topla, qarşıda yeni bir başlanğıc var."
+      ];
+      const pick = msgs[Math.floor(Math.random() * msgs.length)];
+      document.getElementById("result").textContent = pick;
+    }
+  </script>
+</body>
+</html>
